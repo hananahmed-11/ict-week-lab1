@@ -20,3 +20,8 @@ My course is COMP113 - Application of ICT.
 
 I am learning GitHub to manage my projects,
 track changes, and collaborate with others.
+
+## My GitHub Practical
+In this practical, I created a repository,
+added a README file, created a branch,
+and learned how to open a pull request.
