@@ -15,3 +15,8 @@ My course is COMP113 - Application of ICT.
 - Microsoft Excel
 - PowerPoint
 - GitHub
+  
+## Why I Am Learning GitHub
+
+I am learning GitHub to manage my projects,
+track changes, and collaborate with others.
